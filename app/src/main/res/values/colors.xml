@@ -1,0 +1,10 @@
+<resources>
+    <color name="surface">#F5F7F2</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="primary">#176B5B</color>
+    <color name="text_primary">#102C2A</color>
+    <color name="text_secondary">#647572</color>
+    <color name="border">#D5E0DA</color>
+    <color name="result_surface">#E3F0EA</color>
+    <color name="white">#FFFFFF</color>
+</resources>

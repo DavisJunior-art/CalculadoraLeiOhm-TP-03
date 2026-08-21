@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Calculadora Lei de Ohm</string>
+    <string name="invalid_value">Digite um número válido</string>
+    <string name="exactly_two_values">Preencha exatamente duas grandezas para calcular a terceira.</string>
+    <string name="cannot_divide_by_zero">O valor não pode ser zero neste cálculo.</string>
+    <string name="voltage_result">Tensão calculada: %1$s V</string>
+    <string name="resistance_result">Resistência calculada: %1$s Ω</string>
+    <string name="current_result">Corrente calculada: %1$s A</string>
+</resources>
